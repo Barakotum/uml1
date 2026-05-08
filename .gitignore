@@ -1,0 +1,7 @@
+test_data
+*.exe
+*.o
+*.obj
+build
+Debug
+Release
